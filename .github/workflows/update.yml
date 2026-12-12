@@ -38,6 +38,7 @@ jobs:
             "de.nyxnord.tagalarm;github;LundiNord/TagAlarm"
             "de.lundinord.wetter;github;LundiNord/Wetter;WETTER_PAT"
             "de.nyxnord.gbanalyzer;github;LundiNord/GBAnalyzer;GBANALYZER_PAT"
+            "de.nyxnord.schildi;github;LundiNord/SchildiApp"
           )
 
           get_repo_token() {

@@ -1,0 +1,16 @@
+Categories:
+  - Education
+License: MIT
+AuthorName: NyxNord
+AuthorEmail: contact@nyxnord.de
+SourceCode: https://github.com/LundiNord/SchildiApp
+IssueTracker: https://github.com/LundiNord/SchildiApp/issues
+Changelog: https://github.com/LundiNord/SchildiApp/releases
+
+AutoName: SchildiApp
+
+RepoType: git
+Repo: https://github.com/LundiNord/SchildiApp.git
+
+Summary: App for the Studier Langsam orientation week (Informatik/Mathe, KIT).
+Description: SchildiApp is the app for the Studier Langsam orientation week (O-Phase) for computer science and mathematics at KIT. First-year students can check the weekly schedule, news, tickets, chat and help resources. Tutors use it to organize the week together, with schedules, task lists, ticket sales with QR-code check-in, announcements and chat moderation.
