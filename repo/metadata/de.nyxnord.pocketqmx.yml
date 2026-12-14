@@ -1,0 +1,24 @@
+Categories:
+  - Connectivity
+License: LicenseRef-proprietary
+AuthorName: NyxNord
+AuthorEmail: contact@nyxnord.de
+SourceCode: https://github.com/LundiNord/PocketQMX
+IssueTracker: https://github.com/LundiNord/PocketQMX/issues
+Changelog: https://github.com/LundiNord/PocketQMX/releases
+
+AutoName: Pocket QMX
+
+RepoType: git
+Repo: https://github.com/LundiNord/PocketQMX.git
+
+Summary: Control a QRP Labs QMX / QMX+ transceiver over USB-C.
+Description: |-
+    Pocket QMX controls a QRP Labs QMX / QMX+ amateur radio transceiver over
+    USB-C using the radio's CAT command set. It offers a large frequency
+    display with a rotary tuning knob, band and mode buttons, VFO A/B and
+    split, RIT, S-meter, power and SWR readouts, and a live mirror of the
+    QMX's LCD. It includes a CW keyer with memories, hold-to-PTT and
+    hold-to-TUNE, phone audio for SSB through the QMX's USB sound card, an
+    antenna trimming sweep for end-fed antennas, a German band-plan notice
+    for licence classes A, E and N, and a raw CAT console.
