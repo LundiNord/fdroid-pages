@@ -1,1 +1,1 @@
-SchildiApp 1.1.0
+SchildiApp 1.2.0
