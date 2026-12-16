@@ -1,1 +1,1 @@
-PocketQMX 1.0
+PocketQMX 1.1
